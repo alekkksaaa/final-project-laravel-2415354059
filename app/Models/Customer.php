@@ -6,7 +6,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
-    
+
 class Customer extends Model
 {
     protected $fillable = ["customer_id", "name", "email", "phone", "address", "status"];
@@ -18,6 +18,6 @@ class Customer extends Model
     }
     public function subscriptions(): HasMany
     {
-        return $this->hasMany(Subscription::class);
+        return $this->hasMany(\App\Models\Subscription::class);
     }
 }
